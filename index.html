@@ -14,11 +14,19 @@
         
         <!--==================== CSS ====================-->
         <link rel="stylesheet" href="assets/css/styles.css">
+        <link rel="stylesheet" href="assets/css/loader.css">
         <!-- =======================header icon======================= -->
         <link rel="icon" href="/assets/img/header img.png">
         <title>Rahul Sundararaj</title>
     </head>
     <body>
+        <script src="assets/js/loader.js"></script>
+        <script>
+            MovementLoader.mount({
+                engraving: 'RAHUL SUNDARARAJ',
+                theme: localStorage.getItem('selected-theme') === 'dark' ? 'dark' : 'light'
+            });
+        </script>
         
         <!-- Pop up for remainding dark mode! -->
         <!-- <div id="popup" class="popup">
